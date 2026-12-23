@@ -1,0 +1,79 @@
+{
+  "version": "0.1",
+  "bottle_l": 0.5,
+  "ph_target_max": 3.8,
+  "daily_use": {
+    "adult": {"bottles": 4, "body_kg": 60},
+    "child_4_8": {"bottles": 2, "body_kg": 20}
+  },
+  "nutrients": {
+    "vitamin_c":  {"label": "Vitamin C",        "unit": "mg",  "dv": 90,   "overage": 1.40, "limit": {"adult": 2000, "child_4_8": 650}},
+    "niacin":     {"label": "Niacin",           "unit": "mg",  "dv": 16,   "overage": 1.05, "limit": {"adult": 35,   "child_4_8": 15}},
+    "b5":         {"label": "Pantothenic acid", "unit": "mg",  "dv": 5,    "overage": 1.30, "limit": {}},
+    "b6":         {"label": "Vitamin B6",       "unit": "mg",  "dv": 1.7,  "overage": 1.10, "limit": {"adult": 100,  "child_4_8": 40}},
+    "b12":        {"label": "Vitamin B12",      "unit": "mcg", "dv": 2.4,  "overage": 1.40, "limit": {}},
+    "calcium":    {"label": "Calcium",          "unit": "mg",  "dv": 1300, "overage": 1.0,  "limit": {"adult": 2500, "child_4_8": 2500}},
+    "magnesium":  {"label": "Magnesium",        "unit": "mg",  "dv": 420,  "overage": 1.0,  "limit": {"adult": 350,  "child_4_8": 110}},
+    "potassium":  {"label": "Potassium",        "unit": "mg",  "dv": 4700, "overage": 1.0,  "limit": {}},
+    "sodium":     {"label": "Sodium",           "unit": "mg",  "dv": 2300, "overage": 1.0,  "limit": {"adult": 2300, "child_4_8": 1500}},
+    "chloride":   {"label": "Chloride",         "unit": "mg",  "dv": 2300, "overage": 1.0,  "limit": {}}
+  },
+  "ingredients": {
+    "sodium_chloride":     {"label": "Sodium chloride", "mw": 58.44,  "ions": {"Na": 1, "Cl": 1}},
+    "sodium_citrate":      {"label": "Trisodium citrate dihydrate", "mw": 294.10, "ions": {"Na": 3, "cit": 1}},
+    "potassium_chloride":  {"label": "Potassium chloride", "mw": 74.55, "ions": {"K": 1, "Cl": 1}},
+    "potassium_citrate":   {"label": "Tripotassium citrate monohydrate", "mw": 324.41, "ions": {"K": 3, "cit": 1}},
+    "magnesium_chloride":  {"label": "Magnesium chloride hexahydrate", "mw": 203.30, "ions": {"Mg": 1, "Cl": 2}},
+    "calcium_chloride":    {"label": "Calcium chloride dihydrate", "mw": 147.01, "ions": {"Ca": 1, "Cl": 2}},
+    "sodium_bicarbonate":  {"label": "Sodium bicarbonate", "mw": 84.01, "ions": {"Na": 1, "carb": 1}},
+    "potassium_bicarbonate": {"label": "Potassium bicarbonate", "mw": 100.12, "ions": {"K": 1, "carb": 1}},
+    "citric_acid":         {"label": "Citric acid, anhydrous", "mw": 192.12, "ions": {"cit": 1}}
+  },
+  "vitamin_sources": {
+    "vitamin_c": {"label": "Ascorbic acid", "active_fraction": 1.0},
+    "niacin":    {"label": "Niacinamide", "active_fraction": 1.0},
+    "b5":        {"label": "Calcium D-pantothenate", "active_fraction": 0.920},
+    "b6":        {"label": "Pyridoxine hydrochloride", "active_fraction": 0.823},
+    "b12":       {"label": "Cyanocobalamin, 1% trituration", "active_fraction": 0.01}
+  },
+  "lines": {
+    "essential": {
+      "label": "Essential", "acid": false,
+      "salts_mg_per_l": {"calcium_chloride": 110, "magnesium_chloride": 85, "sodium_bicarbonate": 100, "potassium_bicarbonate": 15},
+      "vitamin_claim_pct_dv": {}
+    },
+    "vitamin": {
+      "label": "Vitamin", "acid": true,
+      "salts_mg_per_l": {"citric_acid": 450, "sodium_citrate": 200},
+      "vitamin_claim_pct_dv": {"vitamin_c": 20, "niacin": 25, "b5": 25, "b6": 25, "b12": 25}
+    },
+    "electrolyte": {
+      "label": "Electrolyte", "acid": true,
+      "salts_mg_per_l": {"sodium_chloride": 995, "sodium_citrate": 294, "potassium_chloride": 224, "potassium_citrate": 324, "magnesium_chloride": 703, "citric_acid": 1150},
+      "vitamin_claim_pct_dv": {}
+    },
+    "complete": {
+      "label": "Complete", "acid": true,
+      "salts_mg_per_l": {"sodium_chloride": 995, "sodium_citrate": 294, "potassium_chloride": 224, "potassium_citrate": 324, "magnesium_chloride": 703, "citric_acid": 1150},
+      "vitamin_claim_pct_dv": {"vitamin_c": 20, "niacin": 25, "b5": 25, "b6": 25, "b12": 25}
+    }
+  },
+  "carbonation": {
+    "still":     {"label": "Still", "volumes": 0},
+    "light":     {"label": "Lightly sparkling", "volumes": 2.5},
+    "sparkling": {"label": "Sparkling", "volumes": 3.8}
+  },
+  "sweetness_g_sucrose_eq_per_l": 24,
+  "sweeteners": {
+    "none":       {"label": "Unsweetened"},
+    "cane-sugar": {"label": "Cane sugar", "potency": 1, "added_sugar": true},
+    "stevia":     {"label": "Stevia (rebaudioside A, 95%+)", "potency": 250, "adi_mg_per_kg": 12},
+    "monk-fruit": {"label": "Monk fruit (mogroside V basis)", "potency": 250},
+    "sucralose":  {"label": "Sucralose", "potency": 600, "adi_mg_per_kg": 5}
+  },
+  "flavor_ml_per_l": 0.8,
+  "flavors": {
+    "lemon-lime": "Lemon-lime", "orange": "Orange", "raspberry": "Raspberry",
+    "black-cherry": "Black cherry", "peach": "Peach", "cucumber-mint": "Cucumber-mint"
+  }
+}
