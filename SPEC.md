@@ -118,9 +118,9 @@ Other label points:
 ## 7. Open decisions
 
 1. Brand name: A, B or C above.
-2. Production scale, which sets equipment and cost.
-3. Which few products to pilot. Suggested: Essential still, Electrolyte lemon-lime still with stevia, and Vitamin raspberry lightly sparkling unsweetened. Together they cover all the main process risks except sugar.
-4. Bottle material: glass, aluminum or PET.
+2. Production scale beyond the $10.0K level, which is in [LEVEL_10K.md](LEVEL_10K.md).
+3. Which few products to pilot. Suggested: Essential still, Electrolyte lemon-lime still with stevia, and Vitamin raspberry lightly sparkling unsweetened. Together they cover all the main process risks except sugar. The $10.0K level makes the first two; the third needs the sparkling add-on.
+4. Bottle material above the $10.0K level, which uses amber glass.
 
 ## 8. Next work
 
