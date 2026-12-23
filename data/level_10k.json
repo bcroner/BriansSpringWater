@@ -1,0 +1,71 @@
+{
+  "budget_usd": 10000,
+  "contingency": 0.10,
+  "equipment_still": [
+    ["Reverse osmosis system, 500 gal/day, booster pump", 1149, "https://www.uswatersystems.com/maverick-500-gpd-booster-pump-lite-commercial-ro-system.html"],
+    ["Deionization cartridges and housing", 150, null],
+    ["UV lamp unit", 250, null],
+    ["Closed 55 gal food-grade storage tank, vent filter", 250, null],
+    ["Food-grade transfer pump", 300, null],
+    ["Stainless 55 gal mixing tank with lid, used", 600, "https://www.bid-on-equipment.com/lv/tanks/single-wall-stainless-steel-tanks", "used listings, $440 to $1,250"],
+    ["Clamp-on mixer", 350, null],
+    ["Sanitary 10 in filter housing", 399, "https://www.eascaengineering.com/product-page/10-stainless-cartridge-filter-housing-sanitary"],
+    ["0.2 micron sterile membrane cartridge", 300, "https://www.stouttanks.com/02-micron-polyethersulfone-filter-cartridge-10in.html"],
+    ["Gravity bottle filler, 4 spout", 350, null],
+    ["Bench crown capper", 120, null],
+    ["Water-bath pasteurizer, 80 L, 3 kW, 240 V", 1500, "https://smartbuy.alibaba.com/buyingguides/water-bath-pasteurizer", "guide range, $800 to $2,500"],
+    ["Logging thermometers, 2", 200, null],
+    ["pH meter, conductivity meter, two scales, chlorine strips", 530, null],
+    ["Hoses, valves, sanitary fittings", 400, null],
+    ["Tables, tubs, sanitizer, protective gear", 500, null]
+  ],
+  "startup": [
+    ["Process authority letter, Electrolyte lemon-lime", 250, "https://vanguardlaboratory.com/process-authority-letters/"],
+    ["Process authority classification, Essential", 195, "https://foodscience.caes.uga.edu/extension/services/process-authority-services.html"],
+    ["Better Process Control School, one person", 445, "https://cals.cornell.edu/cornell-agritech/partners-institutes/cornell-food-venture-center/cfvc-services-fees"],
+    ["Source-water and first-batch lab tests", 400, null],
+    ["Trial bottles and ingredients", 300, null]
+  ],
+  "equipment_sparkling": [
+    ["4-head counter-pressure filler", 1999, "http://www.homebrewing.com/equipment/MB_micro-filling-systems-4-head-counter-pressure-filler-KEG811/"],
+    ["Two half-barrel kegs", 300, null],
+    ["CO2 cylinder, regulator, fittings", 350, null],
+    ["Chest freezer with temperature controller", 550, null],
+    ["Carbonation tester", 200, null],
+    ["Process authority letter, Vitamin raspberry", 250, "https://vanguardlaboratory.com/process-authority-letters/"]
+  ],
+  "day": {
+    "shift_min": 480, "setup_min": 60, "cleanup_min": 60,
+    "tank_usable_l": 180, "yield": 0.95,
+    "ro_rated_l_per_day": 1893, "ro_derate": 0.6,
+    "fill_bottles_per_hour": 100
+  },
+  "bath": {
+    "bottles": 48, "water_l": 45, "heater_w": 3000, "efficiency": 0.85,
+    "bath_start_c": 40, "product_start_c": 20, "target_c": 65,
+    "bottle_glass_kg": 0.38, "hold_min": 20, "load_min": 15
+  },
+  "cost": {
+    "ingredient_usd_per_kg": {
+      "Sodium chloride": 1.5, "Trisodium citrate dihydrate": 6, "Potassium chloride": 6,
+      "Tripotassium citrate monohydrate": 9, "Magnesium chloride hexahydrate": 6,
+      "Calcium chloride dihydrate": 6, "Sodium bicarbonate": 3, "Potassium bicarbonate": 8,
+      "Citric acid, anhydrous": 6, "Ascorbic acid": 25, "Niacinamide": 40,
+      "Calcium D-pantothenate": 60, "Pyridoxine hydrochloride": 90,
+      "Cyanocobalamin, 1% trituration": 200, "Cane sugar": 1.5,
+      "Stevia (rebaudioside A, 95%+)": 150, "Monk fruit (mogroside V basis)": 600,
+      "Sucralose": 80, "Carbon dioxide, beverage grade": 3
+    },
+    "flavor_usd_per_l": 60,
+    "still_bottle_usd": 0.657, "sparkling_bottle_usd": 1.37,
+    "cap_label_case_usd": 0.23,
+    "utilities_filters_usd": 0.05,
+    "lab_usd_per_batch": 60,
+    "labor_usd_per_hour": 25
+  },
+  "pilots": [
+    ["essential", "still", "none", null],
+    ["electrolyte", "still", "stevia", "lemon-lime"],
+    ["vitamin", "light", "none", "raspberry"]
+  ]
+}
